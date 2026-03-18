@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyBuddy</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- ===== Landing Page ===== -->
+  <section id="landingPage" class="page active">
+    <div class="landing-page">
+      <h1>StudyBuddy</h1>
+      <p>"Success is the sum of small efforts repeated daily."</p>
+      <img src="mypup.png" alt="Puppy" class="puppy">
+      <button id="goToLogin" class="start-btn">Get Started</button>
+    </div>
+  </section>
+
+  <!-- ===== Login Page ===== -->
+  <section id="loginPage" class="page">
+    <div class="login-page">
+      <div class="login-container">
+        <img src="mypup.png" alt="Puppy" class="puppy-small">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <input type="text" id="loginUsername" placeholder="Username" required>
+          <input type="password" id="loginPassword" placeholder="Password" required>
+          <button type="submit">Login</button>
+        </form>
+        <p>Don't have an account? <span id="goToRegister" class="link-btn">Register</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Register Page ===== -->
+  <section id="registerPage" class="page">
+    <div class="login-page">
+      <div class="login-container">
+        <img src="mypup.png" alt="Puppy" class="puppy-small">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <input type="text" id="regUsername" placeholder="Username" required>
+          <input type="password" id="regPassword" placeholder="Password" required>
+          <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <span id="backToLogin" class="link-btn">Login</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Home Page ===== -->
+  <section id="homePage" class="page">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <ul class="nav-links">
+        <li id="homeLink">Home</li>
+        <li id="dashboardLink">Dashboard</li>
+        <li id="calendarLink">Calendar</li>
+        <li id="puzzleLink">Brain Break</li>
+        <li id="completedLink">Completed Tasks</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top profile bar -->
+      <div class="top-bar">
+        <div id="profileBtn" class="profile-btn">
+          <img src="profile.jpg" alt="Profile" class="profile-pic">
+          <span id="userName">Username</span>
+        </div>
+      </div>
+
+      <!-- Profile Panel -->
+      <div id="profilePanel" class="profile-panel">
+  <img src="profile.jpg" alt="Study Buddy" class="profile-pic">
+  <h4 id="profileName">Username</h4>
+  <p>Points: <span id="profilePoints">0</span></p>
+  <p>Level: <span id="profileLevel">Beginner</span></p>
+  <p>Daily Streak: <span id="profileStreak">0</span> days</p>
+  <div id="profileBadges" class="badges">
+    <span>No badges yet</span>
+  </div>
+  <button id="logoutBtn" class="btn">Log Out</button>
+</div>
+
+      <!-- Home Page Content -->
+      <div id="homeSection">
+        <div class="section tasks-due">
+          <h3>Tasks Due Today</h3>
+          <div id="taskList"><p>No tasks for today yet!</p></div>
+          <button id="addTaskBtn">+ Add Task</button>
+        </div>
+
+        <div class="section deadlines">
+          <h3>Deadlines</h3>
+          <div id="deadlineList"><p>No upcoming deadlines</p></div>
+        </div>
+
+        <div class="section calendar-section">
+          <h3>Calendar</h3>
+          <div id="calendar" class="calendar"></div>
+        </div>
+
+        <div class="section puzzle-section">
+          <h3>Brain Break - Slide Puzzle</h3>
+          <div id="puzzleGame" class="puzzle-game"></div>
+        </div>
+      </div>
+
+       <div id="dashboardSection" class="section" style="display:none;">
+  <h3>Dashboard</h3>
+  <div class="dashboard-item">
+    <label>Points:</label>
+    <div class="progress-bar">
+      <div id="pointsBar" class="progress-fill"></div>
+    </div>
+    <span id="dashPoints">0</span>
+  </div>
+  
+  <div class="dashboard-item">
+    <label>Level:</label>
+    <span id="dashLevel">Beginner</span>
+  </div>
+
+  <div class="dashboard-item">
+    <label>Daily Streak:</label>
+    <div class="progress-bar">
+      <div id="streakBar" class="progress-fill streak-fill"></div>
+    </div>
+    <span id="dashStreak">0</span> days
+  </div>
+
+  <div class="dashboard-item">
+    <label>Badges / Rewards:</label>
+    <div id="dashBadges" class="badges">
+      <span>No badges yet</span>
+    </div>
+  </div>
+
+  <button id="homeLink" class="btn">Back to Home</button>
+</div>
+    </main>
+
+    <!-- Animated Puppy Buddy -->
+    <img src="mypup.png" id="puppyBuddy" alt="Animated Puppy" class="puppy-buddy">
+  </section>
+
+</body>
+</html>
